@@ -234,6 +234,10 @@ nearhost preset enable acme/<name>
 
 Open a pull request against `main` with the preset and its fixtures. Pull requests are squash merged and the title becomes the commit message, so write it as a [Conventional Commit](https://www.conventionalcommits.org/), such as `feat: add the <name> preset` or `fix(vite): read quoted keys in the vite config`. Leave `index.yaml` alone; CI opens the pull request that publishes your change once it is merged.
 
+## Security
+
+Security scanning is provided by [Snyk](https://snyk.io/) through its open source programme.
+
 ## Licence
 
 [MIT](LICENSE)
